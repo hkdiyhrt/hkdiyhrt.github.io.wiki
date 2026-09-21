@@ -1,4 +1,6 @@
 # welcome to hkdiyhrt
+> [!CAUTION]
+> page wip. dead links to be expected. info as up to date as possible. 
 
 hello. i'm lyla. 
 
