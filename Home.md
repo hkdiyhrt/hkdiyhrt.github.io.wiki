@@ -1,1 +1,14 @@
-Welcome to the hkdiyhrt wiki!
+# welcome to hkdiyhrt
+
+hello. i'm lyla. 
+
+this wiki was made to fill in the gap of information left as quarks' website is down and tgr's website hasn't been updated in a million years. 
+
+you can click on the sidebar to your right to look at different topics regarding medical/social/legal transition in hong kong.
+
+this site is part **personal log** and part **practical guide** - feel free to read about it on [[about & timeline]]
+
+---
+
+## info/details/contact 
+shoot me an email (whatdoyousaylyla@proton.me) or find me on insta @sowhatdoyousaylyla
