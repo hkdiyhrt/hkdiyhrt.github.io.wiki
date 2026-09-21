@@ -2,7 +2,7 @@
 
 hello. i'm lyla. 
 
-this wiki was made to fill in the gap of information left as quarks' website is down, tgr's website hasn't been updated in a million years, and te is ran by a mbsogynystic bioessentialist. 
+this wiki was made to fill in the gap of information left as quarks' website is down, tgr's website hasn't been updated in a million years, and te is ran by a misogynistic bioessentialist. 
 
 you can click on the sidebar to your right (or down if you're on mobile) to look at different topics regarding medical/social/legal transition in hong kong.
 
