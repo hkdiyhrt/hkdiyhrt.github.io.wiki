@@ -22,3 +22,10 @@
 * [[deed poll & name change]]
 * [[gender marker change]]
 * [[institutional updates]]
+
+### community resources
+* [[crisis lines & peer support]]
+* [[laser & electrolysis in hk]]
+* [[voice & speech therapy]]
+* [[affirming spaces & salons]]
+* [[online groups & mutual aid]]
